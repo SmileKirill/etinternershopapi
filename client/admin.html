@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Админ — Shop</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">🛒 Shop</a>
+      <nav class="nav">
+        <a href="index.html">Каталог</a>
+        <a href="admin.html">Админ</a>
+        <button id="nav-logout" class="btn btn-sm">Выход</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Управление товарами</h1>
+
+    <section class="admin-form">
+      <h2>Добавить товар</h2>
+      <form id="product-form">
+        <input type="text" name="name" placeholder="Название" required />
+        <textarea name="description" placeholder="Описание"></textarea>
+        <input type="number" name="price" placeholder="Цена" min="0" step="0.01" required />
+        <input type="number" name="stock" placeholder="Остаток" min="0" value="0" />
+        <select name="categoryId" id="admin-category">
+          <option value="">Без категории</option>
+        </select>
+        <input type="file" name="image" accept="image/jpeg,image/png,image/webp,image/gif" />
+        <button type="submit" class="btn">Создать</button>
+      </form>
+      <p id="admin-msg" class="error hidden"></p>
+    </section>
+
+    <section>
+      <h2>Список товаров</h2>
+      <div id="admin-products"></div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Мои заказы — Shop</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">🛒 Shop</a>
+      <nav class="nav">
+        <a href="index.html">Каталог</a>
+        <a href="cart.html">Корзина <span id="cart-count" class="badge">0</span></a>
+        <a href="orders.html" id="nav-orders">Мои заказы</a>
+        <a href="login.html" id="nav-login">Вход</a>
+        <button id="nav-logout" class="btn btn-sm hidden">Выход</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Мои заказы</h1>
+    <div id="orders-list"></div>
+    <p id="orders-empty" class="empty hidden">Заказов пока нет</p>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/orders.js"></script>
+</body>
+</html>
