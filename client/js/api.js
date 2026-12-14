@@ -1,4 +1,4 @@
-const API_BASE = localStorage.getItem('API_BASE') || 'http://localhost:3000/api';
+const API_BASE = localStorage.getItem('API_BASE') || 'https://etinternershopapi.onrender.com/api';
 
 async function api(path, options = {}) {
   const headers = { ...(options.headers || {}) };
